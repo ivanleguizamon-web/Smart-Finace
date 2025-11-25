@@ -1,0 +1,1 @@
+C:\dev\smart_finace_pro\build\app\intermediates\cxx\Debug\c1g125i1\obj\arm64-v8a

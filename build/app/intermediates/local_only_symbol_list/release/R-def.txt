@@ -1,0 +1,7 @@
+R_DEF: Internal format may change without notice
+local
+drawable launch_background
+mipmap app_launcher_icon
+string app_name
+style LaunchTheme
+style NormalTheme

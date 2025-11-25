@@ -1,0 +1,2 @@
+C:/dev/smart_finace_pro/android/app/.cxx/RelWithDebInfo/ltti6725/x86_64/CMakeFiles/edit_cache.dir
+C:/dev/smart_finace_pro/android/app/.cxx/RelWithDebInfo/ltti6725/x86_64/CMakeFiles/rebuild_cache.dir

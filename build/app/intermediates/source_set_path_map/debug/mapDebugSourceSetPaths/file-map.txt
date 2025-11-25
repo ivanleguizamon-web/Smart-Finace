@@ -1,0 +1,37 @@
+com.mycompany.smartfinacepro.app-jetified-datastore-1.0.0-0 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\04bb238eb3285e513a954569e9868211\transformed\jetified-datastore-1.0.0\res
+com.mycompany.smartfinacepro.app-jetified-profileinstaller-1.3.1-1 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\20f07b35b9516d51fde97112e68e51b4\transformed\jetified-profileinstaller-1.3.1\res
+com.mycompany.smartfinacepro.app-browser-1.8.0-2 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\2164563d9ede43012670592867afe0bf\transformed\browser-1.8.0\res
+com.mycompany.smartfinacepro.app-jetified-annotation-experimental-1.4.1-3 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\33e624028acced56e7f7f6b217b98177\transformed\jetified-annotation-experimental-1.4.1\res
+com.mycompany.smartfinacepro.app-jetified-core-1.0.0-4 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\5243d3637b3d93afbb230fc8994f67ff\transformed\jetified-core-1.0.0\res
+com.mycompany.smartfinacepro.app-jetified-window-java-1.2.0-5 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\548cde39cff6cc722798e0d823b2a19d\transformed\jetified-window-java-1.2.0\res
+com.mycompany.smartfinacepro.app-jetified-datastore-preferences-1.0.0-6 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\581be764a82394b850ade4483966a041\transformed\jetified-datastore-preferences-1.0.0\res
+com.mycompany.smartfinacepro.app-jetified-core-ktx-1.16.0-7 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\5f17bee991484c844ab08174602e2968\transformed\jetified-core-ktx-1.16.0\res
+com.mycompany.smartfinacepro.app-lifecycle-viewmodel-2.7.0-8 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\6a49fdad69b6537d5321876b04a36f85\transformed\lifecycle-viewmodel-2.7.0\res
+com.mycompany.smartfinacepro.app-jetified-startup-runtime-1.1.1-9 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\6fcf022b987fed5070f9f4d8019ec80b\transformed\jetified-startup-runtime-1.1.1\res
+com.mycompany.smartfinacepro.app-jetified-lifecycle-livedata-core-ktx-2.7.0-10 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\85c60b6cd118e958fe6d40bf9e2018b8\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.mycompany.smartfinacepro.app-jetified-savedstate-1.2.1-11 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\8f14a97c70e49727f6c96530aa019ba3\transformed\jetified-savedstate-1.2.1\res
+com.mycompany.smartfinacepro.app-jetified-core-viewtree-1.0.0-12 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\90e0084da78914e9f9fd47eec6727cc5\transformed\jetified-core-viewtree-1.0.0\res
+com.mycompany.smartfinacepro.app-jetified-lifecycle-process-2.7.0-13 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\9323aea9701b9cc8381db2096e35cbdc\transformed\jetified-lifecycle-process-2.7.0\res
+com.mycompany.smartfinacepro.app-jetified-tracing-1.2.0-14 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\a7ac71c3c43f5370096cb0d5c2e02425\transformed\jetified-tracing-1.2.0\res
+com.mycompany.smartfinacepro.app-lifecycle-runtime-2.7.0-15 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\ad5939adc735e821d5aed0bd621d59d1\transformed\lifecycle-runtime-2.7.0\res
+com.mycompany.smartfinacepro.app-jetified-window-1.2.0-16 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\c2b380935dc10c84071db51344e7ad37\transformed\jetified-window-1.2.0\res
+com.mycompany.smartfinacepro.app-fragment-1.7.1-17 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\d7a994ed5f8b2fc0ca0c778a2da48721\transformed\fragment-1.7.1\res
+com.mycompany.smartfinacepro.app-lifecycle-livedata-core-2.7.0-18 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\e3356c6e7f2f2695c3ced17cabfd5a8a\transformed\lifecycle-livedata-core-2.7.0\res
+com.mycompany.smartfinacepro.app-core-runtime-2.2.0-19 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\e54a1659b56114699a3788a3f7365144\transformed\core-runtime-2.2.0\res
+com.mycompany.smartfinacepro.app-jetified-activity-1.8.1-20 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\f11a6f868448f4b4d7e8ce3a3bc0529b\transformed\jetified-activity-1.8.1\res
+com.mycompany.smartfinacepro.app-core-1.16.0-21 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\f43f81954347d4c21089a20cbaf32046\transformed\core-1.16.0\res
+com.mycompany.smartfinacepro.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-22 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\f8d73cb93a9640603c6e22b04a51ea61\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.mycompany.smartfinacepro.app-lifecycle-livedata-2.7.0-23 C:\Users\Ivan Leguizamon\.gradle\caches\transforms-4\fbafb40d9a0d16f4dfbfd3020eeca607\transformed\lifecycle-livedata-2.7.0\res
+com.mycompany.smartfinacepro.app-debug-24 C:\dev\smart_finace_pro\android\app\src\debug\res
+com.mycompany.smartfinacepro.app-main-25 C:\dev\smart_finace_pro\android\app\src\main\res
+com.mycompany.smartfinacepro.app-pngs-26 C:\dev\smart_finace_pro\build\app\generated\res\pngs\debug
+com.mycompany.smartfinacepro.app-resValues-27 C:\dev\smart_finace_pro\build\app\generated\res\resValues\debug
+com.mycompany.smartfinacepro.app-packageDebugResources-28 C:\dev\smart_finace_pro\build\app\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.mycompany.smartfinacepro.app-packageDebugResources-29 C:\dev\smart_finace_pro\build\app\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.mycompany.smartfinacepro.app-debug-30 C:\dev\smart_finace_pro\build\app\intermediates\merged_res\debug\mergeDebugResources
+com.mycompany.smartfinacepro.app-debug-31 C:\dev\smart_finace_pro\build\flutter_native_splash\intermediates\packaged_res\debug\packageDebugResources
+com.mycompany.smartfinacepro.app-debug-32 C:\dev\smart_finace_pro\build\path_provider_android\intermediates\packaged_res\debug\packageDebugResources
+com.mycompany.smartfinacepro.app-debug-33 C:\dev\smart_finace_pro\build\share_plus\intermediates\packaged_res\debug\packageDebugResources
+com.mycompany.smartfinacepro.app-debug-34 C:\dev\smart_finace_pro\build\shared_preferences_android\intermediates\packaged_res\debug\packageDebugResources
+com.mycompany.smartfinacepro.app-debug-35 C:\dev\smart_finace_pro\build\sqflite\intermediates\packaged_res\debug\packageDebugResources
+com.mycompany.smartfinacepro.app-debug-36 C:\dev\smart_finace_pro\build\url_launcher_android\intermediates\packaged_res\debug\packageDebugResources

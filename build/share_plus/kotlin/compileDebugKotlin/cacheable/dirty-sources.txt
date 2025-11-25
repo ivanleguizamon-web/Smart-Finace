@@ -1,0 +1,6 @@
+C:\Users\Ivan Leguizamon\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\android\src\main\kotlin\dev\fluttercommunity\plus\share\MethodCallHandler.kt
+C:\Users\Ivan Leguizamon\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\android\src\main\kotlin\dev\fluttercommunity\plus\share\Share.kt
+C:\Users\Ivan Leguizamon\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\android\src\main\kotlin\dev\fluttercommunity\plus\share\ShareSuccessManager.kt
+C:\Users\Ivan Leguizamon\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\android\src\main\kotlin\dev\fluttercommunity\plus\share\SharePlusPendingIntent.kt
+C:\Users\Ivan Leguizamon\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\android\src\main\kotlin\dev\fluttercommunity\plus\share\SharePlusPlugin.kt
+C:\Users\Ivan Leguizamon\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\android\src\main\kotlin\dev\fluttercommunity\plus\share\ShareFileProvider.kt
